@@ -69,3 +69,4 @@ Connections and editor sessions are stored in your local user profile, so they p
 RazorSQL is a commercial product of Richardson Software, LLC. Windows 10 and Windows 11 are trademarks of Microsoft Corporation. Database engine names belong to their respective owners.
 
 <!-- m:47d7ccfaf4 -->
+
